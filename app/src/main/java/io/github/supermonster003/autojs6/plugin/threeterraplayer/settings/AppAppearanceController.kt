@@ -29,6 +29,7 @@ internal object AppAppearanceController {
         val languageTag = resolveLanguageTag(store.language(), hostResult.snapshot)
         val nightMode = resolveNightMode(store.nightMode(), hostResult.snapshot)
 
+        ApplicationNightModeSync.sync(context, store.nightMode(), hostResult)
         applyLanguage(context, languageTag)
         if (AppCompatDelegate.getDefaultNightMode() != nightMode) {
             AppCompatDelegate.setDefaultNightMode(nightMode)

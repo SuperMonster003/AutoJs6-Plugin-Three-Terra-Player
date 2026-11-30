@@ -5,6 +5,12 @@
   "changelog_label_improvement": "优化",
   "changelog_label_dependency": "依赖",
   "$data": {
+    "v1.7.4": {
+      "released_date": "2026/12/01",
+      "fix": [
+        "插件外观与系统深浅色不同时 (例如系统是浅色, 插件跟随 AutoJs6 用深色), 冷启动时先按系统的深浅色与语言显示, 打开后再跳成插件的外观. 现在插件记住上次 AutoJs6 的语言, 深浅色与主题色, 冷启动的第一个画面就按它显示; 在 Android 12 及以上还会把外观告诉系统, 从安装后的第二次启动起启动画面也直接使用插件的外观 (Android 11 及以下的启动画面仍按系统深浅色)"
+      ]
+    },
     "v1.7.3": {
       "released_date": "2026/11/19",
       "improvement": [

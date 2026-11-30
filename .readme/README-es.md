@@ -194,6 +194,12 @@ Las capacidades planificadas y su progreso se mantienen como una lista de casill
 
 ******
 
+#### v1.7.4
+
+_2026/12/01_
+
+- `Corrección` Cuando la apariencia del complemento no coincidía con la del sistema (por ejemplo, un sistema claro con el complemento siguiendo un AutoJs6 oscuro), un arranque en frío mostraba primero el modo y el idioma del sistema y luego saltaba a los del complemento. Ahora el complemento recuerda el último idioma, modo y color de tema de AutoJs6, así que la primera pantalla de un arranque en frío ya los usa; en Android 12 y posteriores además comunica su apariencia al sistema, así que desde el segundo inicio después de instalarlo la pantalla de inicio también la usa desde el principio (en Android 11 y anteriores la pantalla de inicio sigue al sistema)
+
 #### v1.7.3
 
 _2026/11/19_
@@ -208,12 +214,6 @@ _2026/11/19_
 _2026/11/07_
 
 - `Corrección` En las selecciones múltiples del administrador de archivos de AutoJs6, la opción "Reproducir audios seleccionados" de este plugin ya no aparece en inglés en los demás idiomas de la interfaz
-
-#### v1.7.1
-
-_2026/11/07_
-
-- `Mejora` Cuando el administrador de archivos de AutoJs6 ofrece opciones con el mismo nombre para una selección múltiple, las de este plugin llevan la indicación "3-Terra Player", con el mismo nombre que en el Centro de plugins (requiere AutoJs6 6.8.1 o posterior)
 
 ##### Para más historial de versiones, consulta
 
@@ -241,7 +241,7 @@ Compilar un APK release (se firma automáticamente una vez configurada la firma 
 
 Para archivar una publicación, ejecuta la tarea `:app:appendDigestToReleasedFiles`, que copia los APK firmados en `releases/` añadiendo al nombre del archivo la versión y un resumen CRC32.
 
-Los parámetros de compilación se centralizan en `version.properties`: SDK mínimo 24 (Android 7.0), SDK de destino 37, versión actual 1.7.3.
+Los parámetros de compilación se centralizan en `version.properties`: SDK mínimo 24 (Android 7.0), SDK de destino 37, versión actual 1.7.4.
 
 ******
 

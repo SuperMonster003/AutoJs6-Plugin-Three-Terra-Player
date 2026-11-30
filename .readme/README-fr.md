@@ -194,6 +194,12 @@ Les capacités prévues et leur avancement sont tenus à jour sous forme de list
 
 ******
 
+#### v1.7.4
+
+_2026/12/01_
+
+- `Correctif` Lorsque l'apparence du plugin diffère de celle du système (par exemple un système clair et le plugin qui suit un AutoJs6 sombre), un démarrage à froid affichait d'abord le mode et la langue du système, puis basculait vers ceux du plugin. Le plugin retient désormais la dernière langue, le dernier mode et la dernière couleur de thème d'AutoJs6, si bien que le premier écran d'un démarrage à froid les utilise déjà; sur Android 12 et versions ultérieures, il indique aussi son apparence au système, si bien qu'à partir du deuxième lancement après l'installation l'écran de démarrage l'utilise d'emblée (sur Android 11 et versions antérieures, l'écran de démarrage suit toujours le système)
+
 #### v1.7.3
 
 _2026/11/19_
@@ -208,12 +214,6 @@ _2026/11/19_
 _2026/11/07_
 
 - `Correctif` Dans les sélections multiples du gestionnaire de fichiers d'AutoJs6, l'option "Lire les fichiers audio sélectionnés" de ce plugin ne s'affiche plus en anglais dans les autres langues de l'interface
-
-#### v1.7.1
-
-_2026/11/07_
-
-- `Amélioration` Lorsque le gestionnaire de fichiers d'AutoJs6 propose des options de même nom pour une sélection multiple, celles de ce plugin portent la mention "3-Terra Player", nommée comme dans le Centre des plugins (AutoJs6 6.8.1 ou ultérieur requis)
 
 ##### Pour un historique des versions plus complet, voir
 
@@ -241,7 +241,7 @@ Compiler un APK release (signé automatiquement une fois la signature configuré
 
 Pour l'archivage des publications, exécutez la tâche `:app:appendDigestToReleasedFiles`, qui copie les APK signés dans `releases/` en ajoutant au nom de fichier la version et une somme de contrôle CRC32.
 
-Les paramètres de compilation sont centralisés dans `version.properties`: SDK minimal 24 (Android 7.0), SDK cible 37, version actuelle 1.7.3.
+Les paramètres de compilation sont centralisés dans `version.properties`: SDK minimal 24 (Android 7.0), SDK cible 37, version actuelle 1.7.4.
 
 ******
 
