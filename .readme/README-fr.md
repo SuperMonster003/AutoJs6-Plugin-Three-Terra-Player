@@ -278,7 +278,7 @@ Le code du projet est open source sous [Mozilla Public License 2.0](https://gith
 
 ******
 
-- Documentation AutoJs6: https://docs.autojs6.com
+- Documentation AutoJs6: https://supermonster003.github.io/AutoJs6-Documentation
 - Android Media3: https://developer.android.com/media/media3
 - Partage sécurisé de fichiers Android: https://developer.android.com/training/secure-file-sharing
 

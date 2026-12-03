@@ -278,7 +278,7 @@ app/src/main/res/raw-*/plugin_instruction.md
 
 ******
 
-- وثائق AutoJs6: https://docs.autojs6.com
+- وثائق AutoJs6: https://supermonster003.github.io/AutoJs6-Documentation
 - Android Media3: https://developer.android.com/media/media3
 - مشاركة الملفات الآمنة في Android: https://developer.android.com/training/secure-file-sharing
 

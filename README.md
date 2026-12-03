@@ -278,7 +278,7 @@ app/src/main/res/raw-*/plugin_instruction.md
 
 ******
 
-- AutoJs6 文档: https://docs.autojs6.com
+- AutoJs6 文档: https://supermonster003.github.io/AutoJs6-Documentation
 - Android Media3: https://developer.android.com/media/media3
 - Android 安全文件共享: https://developer.android.com/training/secure-file-sharing
 
