@@ -184,7 +184,7 @@ required host build: 5276
 
 ******
 
-外掛程式的能力規劃與完成情況以可勾選清單維護在 Roadmap.md 中, 按里程碑組織並附驗收標準, 涵蓋歌詞, 等化器, 封面取色, 沉浸式介面與工程品質等方向. 未勾選項目表示規劃意向而非目前版本能力, 歡迎透過 Issues 參與討論.
+外掛程式的能力規劃與完成情況以可勾選清單維護在 Roadmap.md 中, 按里程碑組織並附驗收標準, 涵蓋歌詞, 等化器, 封面取色, 沉浸式介面與工程品質等方向. 未勾選項目表示規劃意向而非目前版本能力.
 
 - [檢視 Roadmap.md](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Terra-Player/blob/master/Roadmap.md)
 

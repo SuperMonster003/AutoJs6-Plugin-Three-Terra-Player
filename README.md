@@ -184,7 +184,7 @@ required host build: 5276
 
 ******
 
-插件的能力规划与完成情况以可勾选清单维护在 Roadmap.md 中, 按里程碑组织并附验收标准, 涵盖歌词, 均衡器, 封面取色, 沉浸式界面与工程质量等方向. 未勾选条目表示规划意向而非当前版本能力, 欢迎通过 Issues 参与讨论.
+插件的能力规划与完成情况以可勾选清单维护在 Roadmap.md 中, 按里程碑组织并附验收标准, 涵盖歌词, 均衡器, 封面取色, 沉浸式界面与工程质量等方向. 未勾选条目表示规划意向而非当前版本能力.
 
 - [查看 Roadmap.md](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Terra-Player/blob/master/Roadmap.md)
 

@@ -184,7 +184,7 @@ El descubrimiento en la misma carpeta requiere AutoJs6 6.8.0 (código de versió
 
 ******
 
-Las capacidades planificadas y su progreso se mantienen como una lista de casillas marcables en Roadmap.md, organizada por hitos y con criterios de aceptación, que abarca letras de canciones, ecualizador, colores basados en la carátula, interfaz de borde a borde y calidad de ingeniería. Los elementos sin marcar son intenciones de planificación y no funciones de la versión actual; puedes sumarte a la conversación a través de Issues.
+Las capacidades planificadas y su progreso se mantienen como una lista de casillas marcables en Roadmap.md, organizada por hitos y con criterios de aceptación, que abarca letras de canciones, ecualizador, colores basados en la carátula, interfaz de borde a borde y calidad de ingeniería. Los elementos sin marcar son intenciones de planificación y no funciones de la versión actual.
 
 - [Ver Roadmap.md](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Terra-Player/blob/master/Roadmap.md)
 

@@ -88,7 +88,7 @@
   "p_plugin_scope": "The current version provides protocol v12 read-only single-file and ordered multi-select actions, request-scoped same-folder discovery, a standalone document picker, and a public read-only Android audio entry (including legacy WMA MIME aliases). Hosts without the optional Host Session capability keep playing only the selected file.",
   "p_plugin_packaging": "Same-folder discovery requires AutoJs6 {{ required_host_version }} (version code {{ required_host_build }}) or later with Explorer Action v12; future plugin capabilities will not raise this requirement. Since v1.4.0 the product is named 3-Terra Player while the application ID stays `{{ application_id }}`, so it upgrades in place.",
   "h3_roadmap": "Roadmap",
-  "p_roadmap": "Planned capabilities and their progress are maintained as a checkable list in Roadmap.md, organized by milestone with acceptance criteria, covering lyrics, an equalizer, artwork-based colors, edge-to-edge UI, and engineering quality. Unchecked items are intentions rather than current features; feel free to join the discussion via Issues.",
+  "p_roadmap": "Planned capabilities and their progress are maintained as a checkable list in Roadmap.md, organized by milestone with acceptance criteria, covering lyrics, an equalizer, artwork-based colors, edge-to-edge UI, and engineering quality. Unchecked items are intentions rather than current features.",
   "text_link_roadmap": "View Roadmap.md",
   "h3_release_history": "Release History",
   "h5_for_more_release_history": "For more release history, see",

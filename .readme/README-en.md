@@ -184,7 +184,7 @@ Same-folder discovery requires AutoJs6 6.8.0 (version code 5276) or later with E
 
 ******
 
-Planned capabilities and their progress are maintained as a checkable list in Roadmap.md, organized by milestone with acceptance criteria, covering lyrics, an equalizer, artwork-based colors, edge-to-edge UI, and engineering quality. Unchecked items are intentions rather than current features; feel free to join the discussion via Issues.
+Planned capabilities and their progress are maintained as a checkable list in Roadmap.md, organized by milestone with acceptance criteria, covering lyrics, an equalizer, artwork-based colors, edge-to-edge UI, and engineering quality. Unchecked items are intentions rather than current features.
 
 - [View Roadmap.md](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Terra-Player/blob/master/Roadmap.md)
 

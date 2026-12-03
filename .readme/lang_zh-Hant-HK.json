@@ -88,7 +88,7 @@
   "p_plugin_scope": "目前版本提供通訊協定 v12 的單檔案與有序多選唯讀動作, 要求級同目錄尋找能力, 獨立文件選擇器以及公開的唯讀 Android 音訊入口 (含舊式 WMA MIME 別名). 不提供可選 Host Session 能力的主程式繼續只播放所選檔案.",
   "p_plugin_packaging": "同目錄尋找需要 AutoJs6 {{ required_host_version }} (組建版本 {{ required_host_build }}) 或更新版本並支援 Explorer Action v12; 後續外掛程式能力不會提高此要求. 產品自 v1.4.0 起更名為 3-Terra Player, 應用程式 ID 保持 `{{ application_id }}` 不變, 可覆蓋安裝升級.",
   "h3_roadmap": "開發路線圖",
-  "p_roadmap": "外掛程式的能力規劃與完成情況以可勾選清單維護在 Roadmap.md 中, 按里程碑組織並附有驗收標準, 涵蓋歌詞, 均衡器, 封面取色, 沉浸式介面與工程質素等方向. 未勾選的條目表示規劃意向而非目前版本能力, 歡迎透過 Issues 參與討論.",
+  "p_roadmap": "外掛程式的能力規劃與完成情況以可勾選清單維護在 Roadmap.md 中, 按里程碑組織並附有驗收標準, 涵蓋歌詞, 均衡器, 封面取色, 沉浸式介面與工程質素等方向. 未勾選的條目表示規劃意向而非目前版本能力.",
   "text_link_roadmap": "查看 Roadmap.md",
   "h3_release_history": "版本記錄",
   "h5_for_more_release_history": "更多版本記錄可參閱",

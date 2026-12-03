@@ -88,7 +88,7 @@
   "p_plugin_scope": "当前版本提供协议 v12 的单文件与有序多选只读动作, 请求级同目录发现能力, 独立文档选择器以及公开的只读 Android 音频入口 (含旧式 WMA MIME 别名). 不提供可选 Host Session 能力的宿主继续仅播放所选文件.",
   "p_plugin_packaging": "同目录发现需要 AutoJs6 {{ required_host_version }} (内部版本号 {{ required_host_build }}) 及以上并支持 Explorer Action v12; 后续插件能力不会提高此要求. 产品自 v1.4.0 起更名为 3-Terra Player, 应用 ID 保持 `{{ application_id }}` 不变, 可覆盖安装升级.",
   "h3_roadmap": "开发路线图",
-  "p_roadmap": "插件的能力规划与完成情况以可勾选清单维护在 Roadmap.md 中, 按里程碑组织并附验收标准, 涵盖歌词, 均衡器, 封面取色, 沉浸式界面与工程质量等方向. 未勾选条目表示规划意向而非当前版本能力, 欢迎通过 Issues 参与讨论.",
+  "p_roadmap": "插件的能力规划与完成情况以可勾选清单维护在 Roadmap.md 中, 按里程碑组织并附验收标准, 涵盖歌词, 均衡器, 封面取色, 沉浸式界面与工程质量等方向. 未勾选条目表示规划意向而非当前版本能力.",
   "text_link_roadmap": "查看 Roadmap.md",
   "h3_release_history": "版本历史",
   "h5_for_more_release_history": "更多版本历史可参阅",

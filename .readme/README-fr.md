@@ -184,7 +184,7 @@ La découverte dans le même dossier nécessite AutoJs6 6.8.0 (code de version 5
 
 ******
 
-Les capacités prévues et leur avancement sont tenus à jour sous forme de liste cochable dans Roadmap.md, organisée par jalons avec des critères d'acceptation, couvrant les paroles, un égaliseur, des couleurs tirées de la pochette, une interface bord à bord et la qualité d'ingénierie. Les éléments non cochés sont des intentions et non des capacités de la version actuelle; n'hésitez pas à rejoindre la discussion via les Issues.
+Les capacités prévues et leur avancement sont tenus à jour sous forme de liste cochable dans Roadmap.md, organisée par jalons avec des critères d'acceptation, couvrant les paroles, un égaliseur, des couleurs tirées de la pochette, une interface bord à bord et la qualité d'ingénierie. Les éléments non cochés sont des intentions et non des capacités de la version actuelle.
 
 - [Voir Roadmap.md](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Terra-Player/blob/master/Roadmap.md)
 
