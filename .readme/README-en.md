@@ -196,9 +196,11 @@ Planned capabilities and their progress are maintained as a checkable list in Ro
 
 #### v1.7.4
 
-_2026/12/01_
+_2026/12/03_
 
 - `Fix` When the plugin appearance differs from the system (for example a light system with the plugin following a dark AutoJs6), a cold start first showed the system's night mode and language and then jumped to the plugin's. The plugin now remembers the last AutoJs6 language, night mode and theme color, so the first screen of a cold start already uses them; on Android 12 and later it also tells the system its appearance, so from the second start after installation the splash screen uses it right away too (on Android 11 and earlier the splash screen still follows the system)
+- `Fix` In light mode, the player's top-right overflow menu showed white text on a light surface, which made the Settings entry unreadable
+- `Improvement` The player's top-right overflow menu now uses the same neutral gray surfaces as the player and stands apart from the toolbar in dark mode
 
 #### v1.7.3
 
